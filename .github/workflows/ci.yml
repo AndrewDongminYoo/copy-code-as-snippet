@@ -101,6 +101,19 @@ jobs:
           curl -fsSL https://trunk.io/releases/trunk -o "$RUNNER_TEMP/trunk"
           chmod +x "$RUNNER_TEMP/trunk"
 
+      # pinact upgrade reports new upstream action releases, which is not a CI gate; the pin lint still runs.
+      - name: Disable pinact upgrade in CI
+        run: |
+          cat > .trunk/user.yaml <<'EOF'
+          version: 0.1
+          lint:
+            definitions:
+              - name: pinact
+                commands:
+                  - name: upgrade
+                    enabled: false
+          EOF
+
       - name: Trunk Check
         run: |
           "$RUNNER_TEMP/trunk" check --all --ci

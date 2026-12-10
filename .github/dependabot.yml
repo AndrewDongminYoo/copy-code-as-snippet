@@ -30,6 +30,11 @@ updates:
       - dependency-name: "@types/vscode"
         update-types:
           - version-update:semver-minor
+      # PR #32: Runtime major (glob 14 -> 15) with no open security advisory.
+      # Keep minor, patch, and security updates open.
+      - dependency-name: glob
+        update-types:
+          - version-update:semver-major
     groups:
       npm-minor-patch:
         patterns:

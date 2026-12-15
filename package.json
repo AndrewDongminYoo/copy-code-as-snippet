@@ -132,12 +132,12 @@
   },
   "devDependencies": {
     "@types/mocha": "^10.0.10",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@types/sinon": "^22.0.2",
     "@types/vscode": "1.140.0",
-    "@typescript-eslint/eslint-plugin": "^8.72.1",
-    "@typescript-eslint/parser": "^8.72.1",
-    "@vscode/test-cli": "^0.0.15",
+    "@typescript-eslint/eslint-plugin": "^8.75.0",
+    "@typescript-eslint/parser": "^8.75.0",
+    "@vscode/test-cli": "^0.0.16",
     "@vscode/test-electron": "^3.1.0",
     "@vscode/vsce": "^4.1.0",
     "eslint": "^10.14.0",
@@ -145,20 +145,20 @@
     "ts-loader": "^9.6.2",
     "typescript": "^6.0.3",
     "webpack": "^5.112.2",
-    "webpack-cli": "^7.3.1"
+    "webpack-cli": "^7.3.3"
   },
   "resolutions": {
     "@azure/msal-node": "^7.1.2",
     "diff": "^8.0.4",
-    "glob": "^14.0.8",
-    "minimatch": "^11.0.1",
+    "glob": "^14.0.9",
+    "minimatch": "^11.0.12",
     "qs": "^6.17.0",
     "serialize-javascript": "^7.1.4"
   },
   "dependencies": {
     "@azure/msal-node": "^7.1.2",
-    "glob": "^14.0.8",
-    "minimatch": "^11.0.1",
+    "glob": "^14.0.9",
+    "minimatch": "^11.0.12",
     "serialize-javascript": "^7.1.4"
   }
 }
